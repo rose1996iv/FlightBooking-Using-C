@@ -1,0 +1,9 @@
+.vscode/
+build.log
+app.exe
+auth.exe
+bookings_data.txt
+customers_data.txt
+flights_data.txt
+*.o
+*.obj
